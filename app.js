@@ -1,4 +1,4 @@
-const OPENROCKET_SERVER_URL = 'https://openrocket-mobile.onrender.com/api/openrocket/render';
+const OPENROCKET_SERVER_URL = 'https://openrocket-mobile-server.onrender.com/api/openrocket/render';
 let serverRocketImage = null;
 let lastServerRenderKey = '';
 let serverRenderInFlight = false;
